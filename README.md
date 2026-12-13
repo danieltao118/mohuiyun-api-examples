@@ -101,7 +101,10 @@ print(resp.choices[0].message.content)
 
 | 客户端 / 场景 | 配置文件 |
 |---|---|
-| **Claude Code / Antigravity / Codex / OpenCode / `mhy` CLI** | [`examples/claude-code-cli.md`](examples/claude-code-cli.md) |
+| **Claude Code / Antigravity / Codex / OpenCode / `mhy v1.1.0` CLI** | [`examples/claude-code-cli.md`](examples/claude-code-cli.md) |
+| **Python OpenAI SDK 流式示例** | [`examples/python-openai-sdk.py`](examples/python-openai-sdk.py) |
+| **Node.js 零依赖原生 `fetch` 示例** | [`examples/node-openai-sdk.mjs`](examples/node-openai-sdk.mjs) |
+| **视频生成（Seedance 2.5 / Wan 3.0 / HappyHorse 1.1）** | [`examples/video-generation.py`](examples/video-generation.py) |
 | **Cursor** | [`examples/cursor.md`](examples/cursor.md) |
 | **Cline / Roo Code** | [`examples/cline.md`](examples/cline.md) |
 | **Cherry Studio** | [`examples/cherry-studio.md`](examples/cherry-studio.md) |

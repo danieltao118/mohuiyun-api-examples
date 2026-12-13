@@ -2,12 +2,15 @@
 
 本指南适用于 **Claude Code、Antigravity、Codex、OpenCode、Cursor** 等 AI 编程客户端与终端工作流。
 
-## 1. 方式一：AI Agent 一键安装 `mhy` CLI & Skills（推荐）
+## 1. 方式一：AI Agent 一键安装 `mhy` CLI `v1.1.0` & Skills（推荐）
 
-打开官方 CLI 页面：[`https://console.whenitreset.com/cli/`](https://console.whenitreset.com/cli/)
+打开官方 CLI 页面：[`https://console.whenitreset.com/cli/`](https://console.whenitreset.com/cli/) · 快速接入卡片：[`https://console.whenitreset.com/kb/quick-connect.html`](https://console.whenitreset.com/kb/quick-connect.html)
 
 - 零第三方依赖（仅需 Node.js >= 20），支持 Windows / macOS / Linux。
 - 复制页面中的安装提示词发给支持终端的 AI Agent，会自动下载安装 `mhy` CLI 与配套 Skills，并引导浏览器完成登录与令牌配置。
+- **`mhy v1.1.0` 常用命令**：
+  - `mhy connect [autoclaw|dsh|workbuddy|zcode|generic]`：默认只读预览主流客户端配置；对 DSH / WorkBuddy 支持 `--write` 原子 `0600` 写入并保留 `.bak` 备份（密钥仅存 `.env`）。
+  - `mhy doctor [--offline]`：一键自检 Base URL、令牌状态、本地配置与网络连通性。
 
 ## 2. 方式二：OpenAI 兼容客户端手动配置
 
